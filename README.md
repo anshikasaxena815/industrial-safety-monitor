@@ -2,8 +2,11 @@
 
 A real-time computer vision safety compliance system built with a custom-trained **YOLO11** model, **Supervision** polygon geofencing, **ONNX Runtime** edge optimization, and an interactive **Streamlit** audit dashboard.
 
-## Demo
-*(Demo video will appear here)*
+
+
+https://github.com/user-attachments/assets/f2de7249-c0bd-428e-997f-453742f032f5
+
+
 
 ## Key Features
 - **Custom PPE Detection:** Fine-tuned **YOLO11n** model achieving **0.948 mAP@50** across 7 safety classes (Helmet, Non-Helmet, Person, Vest, Gloves, Shoes, are-arms).
