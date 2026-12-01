@@ -1,0 +1,7 @@
+ultralytics
+supervision
+opencv-python-headless
+onnxruntime
+streamlit
+pandas
+lapx
